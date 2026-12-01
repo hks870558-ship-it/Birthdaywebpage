@@ -1,0 +1,372 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fff8fc;
+    color: #493447;
+    overflow-x: hidden;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #ffd6e7,
+        #e8d8ff,
+        #ffe6ef
+    );
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    padding: 30px 20px;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 750px;
+    animation: fadeUp 1.2s ease;
+}
+
+.top-text {
+    letter-spacing: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #a34d7c;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(65px, 11vw, 115px);
+    color: #d64f8c;
+    line-height: 1.3;
+}
+
+.hero h2 {
+    font-size: clamp(25px, 5vw, 42px);
+    color: #69456c;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    max-width: 500px;
+    margin: auto;
+    line-height: 1.9;
+    color: #735b72;
+}
+
+.main-btn,
+.surprise-btn {
+    border: none;
+    padding: 15px 30px;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #e65b98, #a66bce);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 30px;
+    transition: 0.3s;
+    box-shadow: 0 8px 25px #d96caa55;
+}
+
+.main-btn:hover,
+.surprise-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px #d96caa88;
+}
+
+.scroll-indicator {
+    position: absolute;
+    bottom: 25px;
+    color: #9e5481;
+    font-size: 13px;
+    animation: float 2s infinite;
+}
+
+/* COMMON HEADINGS */
+
+section {
+    padding: 100px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading span {
+    color: #d65a98;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.section-heading h2 {
+    font-size: clamp(26px, 5vw, 38px);
+    margin: 15px 0;
+    color: #69456c;
+}
+
+.section-heading p {
+    color: #92758c;
+}
+
+/* LETTER */
+
+.message-section {
+    background: #fff8fc;
+}
+
+.letter-card {
+    max-width: 750px;
+    margin: auto;
+    background: white;
+    padding: 55px 45px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 15px 50px #c77eaa1c;
+    border: 1px solid #ffe1ee;
+}
+
+.letter-icon {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.letter-card h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 45px;
+    color: #d64f8c;
+    margin-bottom: 25px;
+}
+
+.letter-card p {
+    line-height: 2;
+    margin-bottom: 20px;
+    color: #786476;
+}
+
+.letter-card h3 {
+    color: #d65a98;
+    margin-top: 25px;
+}
+
+/* GALLERY */
+
+.memories-section {
+    background: linear-gradient(135deg, #fff0f7, #f5edff);
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.photo-card {
+    background: white;
+    padding: 12px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px #b47b9c22;
+    transition: 0.4s;
+}
+
+.photo-card:hover {
+    transform: translateY(-10px) rotate(-2deg);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.photo-card p {
+    text-align: center;
+    padding: 15px 5px 8px;
+    color: #a34d7c;
+    font-size: 13px;
+}
+
+/* SURPRISE */
+
+.wish-section {
+    background: linear-gradient(135deg, #eac9ed, #ffd9e9);
+    text-align: center;
+}
+
+.wish-content > span {
+    color: #a34d7c;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.wish-content h2 {
+    font-size: clamp(28px, 5vw, 42px);
+    color: #754c78;
+    margin: 20px 0;
+}
+
+.wish-content p {
+    color: #785c79;
+    line-height: 1.9;
+}
+
+.surprise-message {
+    display: none;
+    max-width: 600px;
+    margin: 40px auto 0;
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px #ad679c33;
+}
+
+.surprise-message.show {
+    display: block;
+    animation: fadeUp 0.8s ease;
+}
+
+.gift {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+.surprise-message h2 {
+    color: #dc5795;
+    font-family: 'Great Vibes', cursive;
+    font-size: 48px;
+}
+
+.surprise-message h3 {
+    color: #d65a98;
+    margin-top: 20px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 45px 20px;
+    background: #4f3855;
+    color: white;
+}
+
+.footer-heart {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+footer h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 38px;
+    color: #ffb6d4;
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 13px;
+    color: #e6cddd;
+    margin-top: 10px;
+}
+
+.copyright {
+    margin-top: 25px;
+    opacity: 0.6;
+}
+
+/* FLOATING HEARTS */
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    pointer-events: none;
+    z-index: 5;
+    animation: heartFloat linear forwards;
+    opacity: 0.7;
+}
+
+@keyframes heartFloat {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+
+    section {
+        padding: 75px 6%;
+    }
+
+    .hero {
+        min-height: 90vh;
+    }
+
+    .top-text {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+        max-width: 350px;
+        margin: auto;
+    }
+
+    .photo-card img {
+        height: 320px;
+    }
+
+    .letter-card {
+        padding: 35px 22px;
+    }
+
+    .surprise-message {
+        padding: 30px 20px;
+    }
+}
