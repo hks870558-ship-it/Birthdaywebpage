@@ -1,162 +1,426 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Happy Birthday ❤️</title>
+    <title>Happy Birthday ♡</title>
 
     <link rel="stylesheet" href="style.css">
 
-    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <div class="background-hearts" id="hearts"></div>
+    <!-- ANIMATION BACKGROUND -->
+    <div id="magic-container"></div>
+    <div class="golden-glow glow-one"></div>
+    <div class="golden-glow glow-two"></div>
 
-    <!-- HERO SECTION -->
 
-    <section class="hero">
+    <!-- PAGE 1: COUNTDOWN -->
+    <section class="page active" id="page1">
+        <div class="center-content">
 
-        <div class="hero-content">
+            <div class="crown">👑</div>
 
-            <p class="top-text">A SPECIAL DAY FOR SOMEONE SPECIAL ✨</p>
+            <p class="small-heading">A MAGICAL DAY IS COMING</p>
 
-            <h1>Happy Birthday</h1>
+            <h1 class="script-title">Something Beautiful</h1>
 
-            <h2 id="personName">My Favourite Person 💗</h2>
+            <h2 class="gold-title">Is About To Happen...</h2>
 
-            <p class="hero-description">
-                Today is all about celebrating you
-                and all the happiness you bring.
+            <p class="intro-description">
+                A little fairytale is waiting for the most
+                special girl in this world.
             </p>
 
-            <button class="main-btn" onclick="scrollToMemories()">
-                Explore Your Surprise ↓
+            <div class="countdown-box">
+                <div class="time-card"><span id="days">00</span><small>Days</small></div>
+                <div class="time-card"><span id="hours">00</span><small>Hours</small></div>
+                <div class="time-card"><span id="minutes">00</span><small>Minutes</small></div>
+                <div class="time-card"><span id="seconds">00</span><small>Seconds</small></div>
+            </div>
+
+            <p class="countdown-caption" id="countdownCaption">
+                Counting every moment until your special day ♡
+            </p>
+
+            <button class="gold-button" onclick="goToPage(2)">
+                Enter Your Fairytale ✨
+            </button>
+
+            <div class="bottom-note">
+                Made specially for Darling Meri Jaan ♡
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- PAGE 2: WELCOME -->
+    <section class="page" id="page2">
+        <div class="center-content">
+
+            <div class="floating-crown">🌷</div>
+
+            <p class="small-heading">TODAY IS ALL ABOUT YOU</p>
+
+            <h1 class="script-title">Happy Birthday</h1>
+
+            <h2 class="gold-title">Darling Meri Jaan ♡</h2>
+
+            <div class="divider">✦ ♡ ✦</div>
+
+            <p class="welcome-text">
+                Aaj taare thode zyada chamak rahe hain,
+                phool thode zyada meethe khil rahe hain,
+                aur duniya thodi zyada khoobsurat lag rahi hai,
+                kyunki aaj tumhara din hai.
+            </p>
+
+            <p class="welcome-highlight">
+                Welcome to your little world of magic! 🦋
+            </p>
+
+            <button class="gold-button" onclick="goToPage(3)">
+                See Your Wishes ♡
             </button>
 
         </div>
+    </section>
 
-        <div class="scroll-indicator">
-            Scroll to discover ↓
+
+    <!-- PAGE 3: BIRTHDAY WISHES -->
+    <section class="page content-page" id="page3">
+
+        <div class="section-heading">
+            <p class="small-heading">A LITTLE BOX FULL OF LOVE</p>
+            <h1 class="script-title">Birthday Wishes</h1>
+            <p>Ten little wishes for ten thousand smiles ♡</p>
+        </div>
+
+        <div class="wishes-grid" id="defaultWishes">
+
+            <div class="wish-card">
+                <span>🌸</span>
+                <h3>Endless Happiness</h3>
+                <p>May your smile always stay bright and your heart always stay happy. Teri hasi hi meri favourite cheez hai.</p>
+            </div>
+
+            <div class="wish-card">
+                <span>🦋</span>
+                <h3>Beautiful Dreams</h3>
+                <p>May every dream in your heart find a beautiful way to come true, aur main hamesha tumhare saath rahun.</p>
+            </div>
+
+            <div class="wish-card">
+                <span>✨</span>
+                <h3>Magical Moments</h3>
+                <p>May every ordinary day turn into a memory worth remembering.</p>
+            </div>
+
+            <div class="wish-card">
+                <span>🌷</span>
+                <h3>New Beginnings</h3>
+                <p>May this new year of your life bring exciting opportunities and lovely surprises.</p>
+            </div>
+
+            <div class="wish-card">
+                <span>💗</span>
+                <h3>Lots of Love</h3>
+                <p>May you always be surrounded by kindness, care and warmth, jitna tum doosron ko deti ho.</p>
+            </div>
+
+            <div class="wish-card">
+                <span>👑</span>
+                <h3>Queen Energy</h3>
+                <p>May you always remember your worth and keep shining like the queen you are.</p>
+            </div>
+
+            <div class="wish-card">
+                <span>🌈</span>
+                <h3>Wonderful Adventures</h3>
+                <p>May life take you to beautiful places and unforgettable experiences.</p>
+            </div>
+
+            <div class="wish-card">
+                <span>🌹</span>
+                <h3>Sweet Surprises</h3>
+                <p>May every day bring you something lovely to smile about.</p>
+            </div>
+
+            <div class="wish-card">
+                <span>🕊️</span>
+                <h3>Peace & Strength</h3>
+                <p>May your heart always find peace and your dreams always find courage.</p>
+            </div>
+
+            <div class="wish-card">
+                <span>🎂</span>
+                <h3>Best Year Ever</h3>
+                <p>May this birthday begin the most wonderful chapter of your life.</p>
+            </div>
+
+        </div>
+
+        <div class="center-button">
+            <button class="gold-button" onclick="goToPage(4)">
+                Little Quotes For You 💭
+            </button>
         </div>
 
     </section>
 
 
-    <!-- BIRTHDAY MESSAGE -->
-
-    <section class="message-section" id="message">
+    <!-- PAGE 4: QUOTES -->
+    <section class="page content-page" id="page4">
 
         <div class="section-heading">
-            <span>💌 A LITTLE MESSAGE</span>
-            <h2>Words From The Heart</h2>
+            <p class="small-heading">WORDS I COULDN'T KEEP INSIDE</p>
+            <h1 class="script-title">Just For You</h1>
+            <p>Kuch baatein sirf tumhare liye ♡</p>
         </div>
 
-        <div class="letter-card">
+        <div class="quote-stage" id="quoteStage">
 
-            <div class="letter-icon">💗</div>
+            <div class="quote-mark">“</div>
 
-            <h2>Dear Special One,</h2>
+            <div class="quote-slide active">
+                <p>Tumhari muskurahat meri sabse pasandida jagah hai, jahan mera dil sabse zyada sukoon mein rehta hai.</p>
+            </div>
 
-            <p>
-                On your special day, I just want to remind you
-                how wonderful you are.
-                May your life always be filled with happiness,
-                laughter, beautiful memories and endless reasons
-                to smile.
-            </p>
+            <div class="quote-slide">
+                <p>Some people feel like a whole home in a single heart. You are mine.</p>
+            </div>
 
-            <p>
-                Keep shining, keep dreaming and never stop being
-                the amazing person you are.
-                You deserve all the beautiful things life has
-                to offer.
-            </p>
+            <div class="quote-slide">
+                <p>Meri har dua mein ek naam hota hai, aur wo naam tumhara hai.</p>
+            </div>
 
-            <h3>With lots of wishes ❤️</h3>
+            <div class="quote-slide">
+                <p>With you, even the most ordinary day feels like a festival.</p>
+            </div>
 
+            <div class="quote-slide">
+                <p>Duniya ki saari khoobsurti ek taraf, aur tumhari ek muskaan ek taraf. Mujhe tum hi chahiye.</p>
+            </div>
+
+            <div class="quote-slide">
+                <p>Tum ho to har din birthday jaisa lagta hai, aur aaj to sach mein hai. Happy Birthday, meri jaan.</p>
+            </div>
+
+            <div class="quote-controls">
+                <button id="quotePrev" aria-label="Previous quote">‹</button>
+                <div class="quote-dots" id="quoteDots"></div>
+                <button id="quoteNext" aria-label="Next quote">›</button>
+            </div>
+
+        </div>
+
+        <div class="center-button">
+            <button class="gold-button" onclick="goToPage(5)">
+                A Letter For You 💌
+            </button>
         </div>
 
     </section>
 
 
-    <!-- MEMORIES SECTION -->
-
-    <section class="memories-section" id="memories">
+    <!-- PAGE 5: PERSONAL LETTER -->
+    <section class="page content-page" id="page5">
 
         <div class="section-heading">
-            <span>📸 BEAUTIFUL MOMENTS</span>
-            <h2>Little Moments, Big Memories</h2>
-            <p>Some moments deserve to be remembered forever.</p>
+            <p class="small-heading">SOME WORDS FROM THE HEART</p>
+            <h1 class="script-title">Dear Darling...</h1>
+        </div>
+
+        <div class="letter-box">
+
+            <div class="letter-decoration">❀</div>
+
+            <h2>My Darling Meri Jaan,</h2>
+
+            <p>Happiest Birthday to you! ♡</p>
+
+            <p>
+                Aaj ka din sirf ek date nahi hai, aaj wo din hai
+                jab duniya ko tum mili. Aur sach kahun to meri
+                duniya ko bhi.
+            </p>
+
+            <p>
+                I hope today brings you more happiness than
+                you can imagine and more beautiful moments
+                than you can count.
+            </p>
+
+            <p>
+                I wish you success in every dream you chase,
+                strength in every challenge and a reason to
+                smile in every little moment.
+            </p>
+
+            <p>
+                Never stop believing in yourself.
+                Keep growing, keep laughing, keep exploring
+                and keep being the wonderful person you are.
+            </p>
+
+            <p>
+                Tum jaisi ho, bilkul waisi hi sabse achhi ho.
+                Bas yahi dua hai ki tumhari har khwahish poori ho
+                aur tumhari aankhon mein kabhi aansu na aayein.
+            </p>
+
+            <p>May your every birthday be more beautiful than the last one.</p>
+
+            <div class="letter-bottom">
+                With lots of warm wishes,
+                <h2>Only for you ♡</h2>
+            </div>
+
+        </div>
+
+        <div class="center-button">
+            <button class="gold-button" onclick="goToPage(6)">
+                Let's See Some Memories 📸
+            </button>
+        </div>
+
+    </section>
+
+
+    <!-- PAGE 6: PHOTO GALLERY -->
+    <section class="page content-page" id="page6">
+
+        <div class="section-heading">
+            <p class="small-heading">LITTLE MOMENTS, BIG MEMORIES</p>
+            <h1 class="script-title">A Gallery Of Smiles</h1>
+            <p>Some moments deserve their own little frame ♡</p>
         </div>
 
         <div class="gallery">
 
-            <div class="photo-card">
-                <img src="images/photo1.jpg" alt="Memory 1">
-                <p>A beautiful moment ✨</p>
+            <div class="photo-frame">
+                <div class="crop"><img src="images/Photo1.jpeg" alt="Memory 1"></div>
+                <p>A beautiful moment 🌸</p>
             </div>
 
-            <div class="photo-card">
-                <img src="images/photo2.jpg" alt="Memory 2">
-                <p>Another lovely memory 💗</p>
+            <div class="photo-frame">
+                <div class="crop"><img src="images/Photo3.jpeg" alt="Memory 2"></div>
+                <p>A sweet memory 🦋</p>
             </div>
 
-            <div class="photo-card">
-                <img src="images/photo3.jpg" alt="Memory 3">
-                <p>Always worth remembering 🌸</p>
+            <div class="photo-frame">
+                <div class="crop"><img src="images/Photo3.jpeg" alt="Memory 3"></div>
+                <p>Simply magical ✨</p>
             </div>
 
-            <div class="photo-card">
-                <img src="images/photo4.jpg" alt="Memory 4">
-                <p>A moment to cherish 🦋</p>
+            <div class="photo-frame">
+                <div class="crop"><img src="images/Photo4.jpeg" alt="Memory 4"></div>
+                <p>Always special 💗</p>
             </div>
 
+        </div>
+
+        <div class="center-button">
+            <button class="gold-button" onclick="goToPage(7)">
+                Add More Wishes ✍️
+            </button>
         </div>
 
     </section>
 
 
-    <!-- WISH SECTION -->
+    <!-- PAGE 7: ADD YOUR OWN WISHES -->
+    <section class="page content-page" id="page7">
 
-    <section class="wish-section">
+        <div class="section-heading">
+            <p class="small-heading">YOUR OWN LITTLE CORNER</p>
+            <h1 class="script-title">More Wishes For You</h1>
+            <p>Add as many special birthday wishes as you like ♡</p>
+        </div>
 
-        <div class="wish-content">
+        <div class="wish-input-box">
 
-            <span>🎂 ONE MORE THING...</span>
+            <label for="wishInput">Write a special wish:</label>
 
-            <h2>Ready For Your Surprise?</h2>
+            <textarea
+                id="wishInput"
+                placeholder="Write your beautiful birthday wish here... 💗"
+                maxlength="500"
+            ></textarea>
 
-            <p>
-                There's a little surprise waiting for you.
-                Click below to reveal it!
-            </p>
-
-            <button class="surprise-btn" id="surpriseBtn">
-                Open Your Surprise 🎁
+            <button class="gold-button" id="addWishBtn">
+                Add My Wish ✨
             </button>
 
-            <div class="surprise-message" id="surpriseMessage">
+            <p class="input-note">
+                Your wishes will appear in beautiful cards below.
+            </p>
 
-                <div class="gift">🎁</div>
+        </div>
 
-                <h2>Happy Birthday! 💖</h2>
+        <div class="custom-wishes" id="customWishes"></div>
+
+        <div class="center-button">
+            <button class="gold-button" onclick="goToPage(8)">
+                One Last Surprise 🎁
+            </button>
+        </div>
+
+    </section>
+
+
+    <!-- PAGE 8: FINAL SURPRISE -->
+    <section class="page" id="page8">
+
+        <div class="center-content final-content">
+
+            <div class="final-gift" id="finalGift">🎁</div>
+
+            <p class="small-heading">THE FINAL LITTLE MAGIC</p>
+
+            <h1 class="script-title">One Last Wish...</h1>
+
+            <h2 class="gold-title">For You ♡</h2>
+
+            <p class="final-description">
+                I love you not only for what you are, but for what I am when I am with you. Happy birthday.
+                May your life always feel like a fairytale,
+                your dreams always find their wings,
+                and your days always carry a little sunshine.
+            </p>
+
+            <button class="gold-button" id="finalBtn">
+                Reveal Your Final Surprise ♡
+            </button>
+
+            <div class="final-message" id="finalMessage">
+
+                <div class="final-flowers">🌸 🦋 🌷 ✨</div>
+
+                <h1>Happiest Birthday!</h1>
+
+                <h2>HAPPY BIRTHDAY BETUUU 💗</h2>
+                <h2 class="final-subtitle">May your day be as beautiful as your heart.</h2>
 
                 <p>
-                    May this new chapter bring you countless
-                    smiles, exciting adventures, beautiful
-                    opportunities and dreams coming true.
-
-                    <br><br>
-
-                    Never forget how special you are.
-                    Keep smiling! 🌷
+                    Never forget how wonderful you are.
+                    Keep smiling, keep shining and keep
+                    making this world a more beautiful place.
+                    Tum meri sabse khoobsurat dua ho.
                 </p>
 
-                <h3>Lots of Birthday Wishes! ❤️</h3>
+                <h3>Lots of Birthday Wishes!</h3>
+                <h4>
+                    LOVE YOU 💕<br>
+                    YOUR LIFE IS FULL OF JOY AND HAPPINESS ♡
+                </h4>
+
+                <h2 class="final-signature">By Your useless person ♡</h2>
 
             </div>
 
@@ -165,20 +429,17 @@
     </section>
 
 
-    <!-- FOOTER -->
+    <!-- NAVIGATION -->
+    <div class="page-navigation" id="pageNavigation">
+        <button id="prevBtn" onclick="previousPage()">← Back</button>
+        <span id="pageNumber">1 / 8</span>
+        <button id="nextBtn" onclick="nextPage()">Next →</button>
+    </div>
 
-    <footer>
-        <div class="footer-heart">💗</div>
-
-        <h2>Made With Love</h2>
-
-        <p>A little website for a very special birthday.</p>
-
-        <p class="copyright">
-            © 2026 | Birthday Surprise
-        </p>
+    <footer id="footer">
+        <p>Made with a little magic and lots of warm wishes ♡</p>
+        <span>Only for you 🌷</span>
     </footer>
-
 
     <script src="script.js"></script>
 
